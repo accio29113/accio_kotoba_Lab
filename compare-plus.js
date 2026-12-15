@@ -25,10 +25,10 @@ function setup(){
  }
 
  else if(kind==='size'){const size=v=>Math.max(20,Math.min(200,v))*.4;$('#c-size-current').style.fontSize=size(n)+'px';$('#c-size-target').style.fontSize=size(target)+'px';$('#c-size-value').textContent=String(n);$('#c-size-target-value').textContent=String(target);help.textContent='100を もとの おおきさとする れんしゅうだよ。えの はんいは 20〜200。それより おおきい・ちいさい ときは、はしの おおきさで みせるよ。';}
- else if(kind==='direction'){const arr=$('#c-arrow'),ref=$('#c-arrow-target');$('#c-angle').textContent=n+'ど';$('#c-angle-target').textContent=target+'ど';const paint=(el,value)=>{el.textContent='➤';el.style.transform=`rotate(${mode==='scratch'?value-90:-value}deg)`;};paint(arr,n);paint(ref,target);help.textContent=mode==='scratch'?'むきの すうじを くらべるよ。ねこの はなが むいている ほうを みてね。0どは うえ、90どは みぎ。':'ねこの はなが むいている ほうを みてね。0どは みぎ、90どは うえ、180どは ひだり、270どは した。ななめは れんしゅうの えだよ。じっさいの きょうざいは かくにんちゅう。';;}
+ else if(kind==='direction'){const arr=$('#c-arrow'),ref=$('#c-arrow-target');$('#c-angle').textContent=n+'ど';$('#c-angle-target').textContent=target+'ど';const paint=(el,value)=>{el.textContent='➤';el.style.transform=`rotate(${value-90}deg)`;};paint(arr,n);paint(ref,target);help.innerHTML='むきの すうじを くらべるよ。ねこの はなが むいている ほうを みてね。0どは うえ、90どは みぎ。プロ<ruby>検<rt>けん</rt></ruby>では、みぎが 0どだよ。';;}
  else help.textContent='';
  }
- select.addEventListener('change',()=>{kind=select.value;a.value=kind==='size'?100:kind==='direction'?(mode==='scratch'?90:0):3;upd()});[a,b,op].forEach(x=>x.addEventListener('input',upd));note.querySelectorAll('[data-d]').forEach(btn=>btn.addEventListener('click',()=>{let n=Number(a.value)||0;a.value=Math.max(-10,Math.min(10,n+Number(btn.dataset.d)));upd()}));upd();
+ select.addEventListener('change',()=>{kind=select.value;a.value=kind==='size'?100:kind==='direction'?90:3;upd()});[a,b,op].forEach(x=>x.addEventListener('input',upd));note.querySelectorAll('[data-d]').forEach(btn=>btn.addEventListener('click',()=>{let n=Number(a.value)||0;a.value=Math.max(-10,Math.min(10,n+Number(btn.dataset.d)));upd()}));upd();
 }
 render=function(){old();if(active==='compare')setup()};render();
 })();
