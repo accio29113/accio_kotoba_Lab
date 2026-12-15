@@ -37,3 +37,12 @@ accio-logo.png：アクシオのロゴ
 README.txt：この説明書
 
 元のSites版とは別のサイトになります。このZIPを編集・公開しても元のSites版は変わりません。
+
+【キャラクターとフォントについて】
+chars.js：わくわくパソコンと同じ、ねこ・いぬ・うさぎのイラスト
+chars.css：イラストの大きさと、フォントの指定
+fonts.css と fonts フォルダー：丸ゴシック「Zen Maru Gothic」（SIL Open Font License）
+
+【公開用の追加ファイル】
+favicon.svg・favicon-32.png・apple-touch-icon.png：ブラウザのタブやホーム画面に出る、ねこのアイコン
+.nojekyll：空のファイルです。そのままアップロードしてください。

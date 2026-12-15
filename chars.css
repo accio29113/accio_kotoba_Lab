@@ -1,0 +1,4 @@
+:root,body,button,input,select,textarea{font-family:'Zen Maru Gothic','Hiragino Maru Gothic ProN','BIZ UDPGothic','Yu Gothic',system-ui,sans-serif}
+svg.ico{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.28em}
+.dot svg.ico,.walker svg.ico,#walker svg.ico,#c-size-current svg.ico,#c-size-target svg.ico,.c-character svg.ico{display:block;width:1em;height:1em;vertical-align:baseline}
+.fn-cat svg.ico{width:1em;height:1em;vertical-align:-.15em}

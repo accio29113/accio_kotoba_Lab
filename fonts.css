@@ -1,0 +1,4 @@
+/* Zen Maru Gothic（SIL Open Font License） 本文用に ひらがな・カタカナ・JIS第1/第2水準漢字をまとめた版 */
+@font-face{font-family:'Zen Maru Gothic';font-style:normal;font-display:swap;font-weight:400;src:url(./fonts/zen-maru-gothic-400.woff2) format('woff2')}
+@font-face{font-family:'Zen Maru Gothic';font-style:normal;font-display:swap;font-weight:700;src:url(./fonts/zen-maru-gothic-700.woff2) format('woff2')}
+@font-face{font-family:'Zen Maru Gothic';font-style:normal;font-display:swap;font-weight:900;src:url(./fonts/zen-maru-gothic-900.woff2) format('woff2')}
